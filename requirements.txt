@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn
+streamlit
+requests
+python-dotenv
+supabase
+langchain
+langchain-community
+langchain-classic
+langchain-google-genai
+sqlalchemy
+psycopg[binary]
+langchain-tavily
