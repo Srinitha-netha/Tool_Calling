@@ -1,9 +1,8 @@
 
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-
-from web_tools import search_web
-from db_tools import database_search
+from backend.web_tools import search_web
+from backend.db_tools import database_search
 
 
 app = FastAPI()
